@@ -8,8 +8,8 @@ Basically, an ontology is a database with rules.  These rules apply some structu
 
 ### So... What is an Inference?
 
-An inference is a piece of information that has been extracted from, but not explicitly stored in, an ontology.  
-In order to properly describe what inferences are, we also first clarify their limitations.  Humans can make an inference about something by observing similarities between it and some more known classification, and "reasonably" relating the two.  
+An inference is a piece of information that has been extracted from, but not explicitly stored in, an ontology. 
+ In order to properly describe what inferences are, we must also first clarify their limitations.  Humans can make an inference about something by observing similarities between it and some more known classification, and "reasonably" relating the two, as long as it seems logical to do so.  Refer to the following example for further clarification.  
 
 ### An Example Ontology
 
