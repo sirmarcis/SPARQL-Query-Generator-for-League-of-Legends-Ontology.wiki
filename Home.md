@@ -6,5 +6,6 @@ Welcome to the SPARQL-Query-Generator-for-League-of-Legends-Ontology wiki!  Here
 
 ### Main Project Webpage Links
 * [Main Project Website](https://tw.rpi.edu/web/Courses/Ontologies/2017/LeagueofLegends)
+* [Most Recent Ontology Download](https://tw.rpi.edu/web/Courses/Ontologies/2017/LeagueofLegends/Ontology)
 * [Maintenance Policies and Getting Involved](https://tw.rpi.edu/web/Courses/Ontologies/2017/LeagueofLegends/GettingInvolved)
 
